@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Портфолио | Флора Елизавета</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Навигация -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">🖥️ elilalisa </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">Обо мне</a></li>
+        <li><a href="#skills" class="nav-link">Навыки</a></li>
+        <li><a href="#projects" class="nav-link">Проекты</a></li>
+        <li><a href="#contact" class="nav-link">Контакты</a></li>
+      </ul>
+      <div class="burger" id="burger">
+        <i class="fas fa-bars"></i>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero секция -->
+  <section class="hero" id="hero">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <h1 class="glitch" data-text="Добро пожаловать!</h1>
+        <p class="subtitle">Графический дизайнер - Елизавета Флора</p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">Смотреть проекты</a>
+          <a href="#contact" class="btn btn-outline">Связаться</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="code-animation">
+          <pre>&lt;div&gt; <span class="code-green">Hello</span> &lt;/div&gt;</pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Обо мне -->
+  <section id="about" class="section about">
+    <div class="container">
+      <h2 class="section-title">Обо мне</h2>
+      <div class="about-content">
+        <div class="about-text">
+          <p>О себе: трудолюбивая и педантичная, люблю дисциплину и следую правилам, открыта к новым людям и новым начинаниям, люблю через коммуникацию черпать новые идеи для работы.</p>
+          <div class="stats">
+            <div class="stat">
+              <span class="stat-number" data-target="5">0</span>
+              <span class="stat-label">Проектов</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-target="3">0</span>
+              <span class="stat-label">Месяца опыта</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-target="100">0</span>
+              <span class="stat-label">% энтузиазма</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-code">
+          <pre class="code-block">
+<span class="code-comment">// Обо мне</span>
+<span class="code-keyword">const</span> developer = {
+  name: <span class="code-string">"Елизавета"</span>,
+  skills: [<span class="code-string">"HTML"</span>, <span class="code-string">"CSS"</span>, <span class="code-string">"JS"</span>],
+  goal: <span class="code-string">"Стать Senior"</span>
+};
+          </pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Навыки -->
+  <section id="skills" class="section skills">
+    <div class="container">
+      <h2 class="section-title">Мои навыки</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <i class="fab fa-html5 skill-icon"></i>
+          <h3>HTML5</h3>
+          <div class="progress-bar">
+            <div class="progress" style="width: 90%"></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <i class="fab fa-css3-alt skill-icon"></i>
+          <h3>CSS3</h3>
+          <div class="progress-bar">
+            <div class="progress" style="width: 85%"></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <i class="fab fa-js skill-icon"></i>
+          <h3>JavaScript</h3>
+          <div class="progress-bar">
+            <div class="progress" style="width: 70%"></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <i class="fab fa-react skill-icon"></i>
+          <h3>React</h3>
+          <div class="progress-bar">
+            <div class="progress" style="width: 60%"></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <i class="fab fa-git-alt skill-icon"></i>
+          <h3>Git</h3>
+          <div class="progress-bar">
+            <div class="progress" style="width: 75%"></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <i class="fas fa-mobile-alt skill-icon"></i>
+          <h3>Adaptive</h3>
+          <div class="progress-bar">
+            <div class="progress" style="width: 80%"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Проекты -->
+  <section id="projects" class="section projects">
+    <div class="container">
+      <h2 class="section-title">Мои проекты</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-image">
+            <i class="fas fa-laptop-code project-icon"></i>
+          </div>
+          <div class="project-info">
+            <h3>Landing Page</h3>
+            <p>Адаптивный лендинг с анимациями</p>
+            <div class="project-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JS</span>
+            </div>
+            <a href="#" class="btn btn-small">Смотреть →</a>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-image">
+            <i class="fas fa-tasks project-icon"></i>
+          </div>
+          <div class="project-info">
+            <h3>To-Do App</h3>
+            <p>Приложение для задач на React</p>
+            <div class="project-tags">
+              <span>React</span>
+              <span>Hooks</span>
+              <span>CSS</span>
+            </div>
+            <a href="#" class="btn btn-small">Смотреть →</a>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-image">
+            <i class="fas fa-cloud-sun project-icon"></i>
+          </div>
+          <div class="project-info">
+            <h3>Weather App</h3>
+            <p>Погода через API</p>
+            <div class="project-tags">
+              <span>API</span>
+              <span>Fetch</span>
+              <span>Async</span>
+            </div>
+            <a href="#" class="btn btn-small">Смотреть →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Контакты -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <h2 class="section-title">Связаться со мной</h2>
+      <div class="contact-container">
+        <form id="contactForm" class="contact-form">
+          <div class="form-group">
+            <input type="text" id="name" placeholder="Ваше имя" required />
+            <i class="fas fa-user form-icon"></i>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" placeholder="Email" required />
+            <i class="fas fa-envelope form-icon"></i>
+          </div>
+          <div class="form-group">
+            <textarea id="message" placeholder="Сообщение" required></textarea>
+            <i class="fas fa-pen form-icon"></i>
+          </div>
+          <button type="submit" class="btn btn-primary btn-submit">
+            <span>Отправить</span>
+            <i class="fas fa-paper-plane"></i>
+          </button>
+          <p id="formMessage" class="form-message"></p>
+        </form>
+        <div class="contact-info">
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <span>ivan@example.com</span>
+          </div>
+          <div class="contact-item">
+            <i class="fab fa-github"></i>
+            <span>github.com/ivan-dev</span>
+          </div>
+          <div class="contact-item">
+            <i class="fab fa-telegram"></i>
+            <span>@ivan_dev</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 elilalisa | Сделано с ❤️</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
